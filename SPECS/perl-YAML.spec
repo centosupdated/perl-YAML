@@ -7,7 +7,7 @@
 
 Name:           perl-YAML
 Version:        1.24
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        YAML Ain't Markup Language (tm)
 License:        GPL+ or Artistic
 URL:            http://search.cpan.org/dist/YAML/
@@ -117,6 +117,9 @@ make test
 %{_mandir}/man3/YAML::Types.3*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1.24-3
+- Rebuild with enable hardening (bug #1636329)
+
 * Fri Feb 09 2018 Fedora Release Engineering <releng@fedoraproject.org> - 1.24-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
